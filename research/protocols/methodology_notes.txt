@@ -1,0 +1,1 @@
+30 synthetic images evaluated under six conditions; 180 unique image-condition pairs. Error bars are sample standard deviations across images. Normal PSNR is infinite for identical images; its SD is undefined and it is omitted from the PSNR plot. Results do not measure biometric recognition performance. No significance testing performed.

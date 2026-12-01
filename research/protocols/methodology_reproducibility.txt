@@ -1,0 +1,1 @@
+Five seed-level means per distortion and severity; sample SD, CV and pointwise Student t 95% intervals (df=4). Intervals exploratory, conditional on synthetic generator. Per-image Spearman severity versus SSIM. No independent real-world validation. Graph error bars show SD, not CI. Seed 42 may overlap earlier experiments.

@@ -1,0 +1,5 @@
+Windows-11-10.0.26300-SP0
+Intel64 Family 6 Model 186 Stepping 3, GenuineIntel
+PyTorch: 2.15.0+cpu
+ONNX: 1.32.0
+Providers: ['AzureExecutionProvider', 'CPUExecutionProvider']

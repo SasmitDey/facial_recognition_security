@@ -1,0 +1,1 @@
+100 synthetic images per distortion-level cell; mean and sample SD, pointwise 95% Student t intervals across images. Repeated images across levels; intervals are not simultaneous. Severity scales are not physically equivalent across distortions. No biometric performance inference.
